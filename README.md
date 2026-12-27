@@ -19,7 +19,9 @@ A full-screen New Year countdown for your TV, your laptop or your stream. The la
 2. URL: `https://yorben.me/new-year/countdown/?overlay`, width `1920`, height `1080`.
 3. For your own words at midnight, put them behind the address: `?overlay#m=Happy%20New%20Year%20chat`.
 
-Only the clock and the fireworks are drawn, on a transparent background. It also works in Streamlabs and other programs with a browser source.
+![An example stream with a camera and a chat, and over it 2027 in golden fireworks](media/obs.jpg)
+
+The background is transparent: only the clock, the next country and the fireworks are drawn. It is silent, and it also works in Streamlabs and other programs with a browser source. Step by step: [New Year countdown for OBS](https://yorben.me/guides/new-year-countdown-obs/).
 
 Want to see midnight now? Add `&now=2026-12-31T22:59:45Z`: the clock starts there. (That is 23:59:45 in Berlin. Pick the time that is just before midnight for you.)
 
