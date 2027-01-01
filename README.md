@@ -49,6 +49,8 @@ The words are in [`texts.js`](texts.js). For a picture in chat previews, fill in
 - [Fireworks Wish](https://github.com/Yvsleyen00941/fireworks-wish): send somebody fireworks with their name in them. The same engine, with its own documentation.
 - [Frostline](https://github.com/Yvsleyen00941/Frostline): snow on your real Windows or Mac desktop, with the little red plow from this page. Free and open source.
 - [Snow for websites](https://github.com/Yvsleyen00941/frostline-snow): one script tag.
+- [Ember](https://github.com/Yvsleyen00941/Ember): is your computer hot or loud? It shows which app does it, on that app's own window. For Mac and Windows, free and open source.
+- [Selkie](https://github.com/Yvsleyen00941/Selkie): the edges of a MacBook trackpad as sliders for volume and brightness. Free and open source.
 
 ## License
 
